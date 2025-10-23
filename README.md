@@ -5,32 +5,12 @@
 ---
 
 ## 目录
-- [部分成果截图](#部分成果截图)
 - [version-1: first-Django-app part 1-4](#version-1-first-django-app-part-1-4)
 - [version-2: first-Django-app part 4-5](#version-2-first-django-app-part-4-5)
 - [version-finall: first-Django-app part 5-8](#version-finall-first-django-app-part-5-8)
-
+- [部分成果截图](#部分成果截图)
 ---
-## 部分成果截图
 
-<img width="210" height="142" alt="屏幕截图 2025-10-22 202825" src="https://github.com/user-attachments/assets/23324ecb-a8f7-4f7e-9a95-eeac6506d2cd" />
-
-
-<img width="309" height="185" alt="屏幕截图 2025-10-22 202831" src="https://github.com/user-attachments/assets/e44b60ad-9a5e-4b8b-b2fc-b7c1f8fe8196" />
-
-<img width="218" height="175" alt="屏幕截图 2025-10-22 202839" src="https://github.com/user-attachments/assets/70467726-940f-4b63-ab08-d9ef2e59deee" />
-
-<img width="688" height="261" alt="屏幕截图 2025-10-23 005117" src="https://github.com/user-attachments/assets/c41fcda6-2dd6-44d9-b2ce-77131e92934d" />
-
-<img width="283" height="169" alt="屏幕截图 2025-10-23 135243" src="https://github.com/user-attachments/assets/bed7697d-1b71-4975-9f35-e745bf233de6" />
-
-<img width="1277" height="1158" alt="屏幕截图 2025-10-23 141652" src="https://github.com/user-attachments/assets/afc5390a-0c52-462c-9fb3-05544fa0be5f" />
-
-<img width="898" height="399" alt="屏幕截图 2025-10-23 143106" src="https://github.com/user-attachments/assets/58affde2-d389-4f30-98a4-50ce8007160c" />
-
-<img width="918" height="376" alt="屏幕截图 2025-10-23 143122" src="https://github.com/user-attachments/assets/91a9dd9a-8d1b-494f-89fe-e43bc38a4a54" />
-
-<img width="920" height="560" alt="屏幕截图 2025-10-23 143401" src="https://github.com/user-attachments/assets/1a3c327b-d081-4d37-b68b-639fa93544e3" />
 
 
 
@@ -111,3 +91,24 @@ class IndexView(generic.ListView):
 可覆盖 Django 默认模板实现自己功能。
 
 ---
+
+## 部分成果截图
+
+<img width="210" height="142" alt="屏幕截图 2025-10-22 202825" src="https://github.com/user-attachments/assets/23324ecb-a8f7-4f7e-9a95-eeac6506d2cd" />
+
+
+<img width="309" height="185" alt="屏幕截图 2025-10-22 202831" src="https://github.com/user-attachments/assets/e44b60ad-9a5e-4b8b-b2fc-b7c1f8fe8196" />
+
+<img width="218" height="175" alt="屏幕截图 2025-10-22 202839" src="https://github.com/user-attachments/assets/70467726-940f-4b63-ab08-d9ef2e59deee" />
+
+<img width="688" height="261" alt="屏幕截图 2025-10-23 005117" src="https://github.com/user-attachments/assets/c41fcda6-2dd6-44d9-b2ce-77131e92934d" />
+
+<img width="283" height="169" alt="屏幕截图 2025-10-23 135243" src="https://github.com/user-attachments/assets/bed7697d-1b71-4975-9f35-e745bf233de6" />
+
+<img width="1277" height="1158" alt="屏幕截图 2025-10-23 141652" src="https://github.com/user-attachments/assets/afc5390a-0c52-462c-9fb3-05544fa0be5f" />
+
+<img width="898" height="399" alt="屏幕截图 2025-10-23 143106" src="https://github.com/user-attachments/assets/58affde2-d389-4f30-98a4-50ce8007160c" />
+
+<img width="918" height="376" alt="屏幕截图 2025-10-23 143122" src="https://github.com/user-attachments/assets/91a9dd9a-8d1b-494f-89fe-e43bc38a4a54" />
+
+<img width="920" height="560" alt="屏幕截图 2025-10-23 143401" src="https://github.com/user-attachments/assets/1a3c327b-d081-4d37-b68b-639fa93544e3" />
