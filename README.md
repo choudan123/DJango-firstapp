@@ -1,4 +1,6 @@
 本文档仅展示对官方文档有疑问或者有感触的地方
+每次文档中出现大部分视图的改变时，更新version
+
 -version-1- first-Django-app part 1-4
 
 1. Interger 和 Bigint的区别
@@ -44,5 +46,18 @@ id_c5b4b260 为哈希值 为索引提供唯一性
 2.Question.objects.filter(pub_date__lte=timezone.now()).order_by("-pub_date")[:5]
 此代码中的pub_date__lte为ORM中内置的查询条件，可作为判断语句使用
 
--version-finall- first-Django-app part 4-8
+-version-finall- first-Django-app part 5-8
+
+1.!!!!测试驱动开发!!!!!
+一些程序员遵循一种称为“ 测试驱动开发 ”的准则；他们实际上在编写代码之前先编写测试。这看起来可能违反直觉，但实际上它与大多数人经常做的事情类似：描述一个问题，然后编写一些代码来解决它。测试驱动开发将问题形式化为 Python 测试用例。
+
+更普遍的情况是，一个刚接触自动化测试的新手更倾向于先写代码，然后再写测试。虽然提前写测试可能更好，但是晚点写起码也比没有强。
+
+有时候很难决定从哪里开始下手写测试。如果你才写了几千行 Python 代码，选择从哪里开始写测试确实不怎么简单。如果是这种情况，那么在你下次修改代码（比如加新功能，或者修复 Bug）之前写个测试是比较合理且有效的。
+
+个人感悟：在读到此文档之前，本人开发文件都是开发驱动，再编写测试，甚至没有用到Django强大的测试功能。只是简单地对接口的返回进行检测。后续若有开发项目，将会学习该模式。
+
+2.自定义后台界面和风格
+现在在 templates 目录内创建一个名为 admin 的目录，并将默认的 Django 管理界面模板目录中的模板文件 admin/base_site.html 复制到该目录中。默认的 Django 管理界面模板目录位于 Django 源代码中（django/contrib/admin/templates）。
+可覆盖Django默认模板实现自己功能。
 
