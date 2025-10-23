@@ -29,4 +29,20 @@ id_c5b4b260 为哈希值 为索引提供唯一性
 
 8.F（） 表达式直接进行数据库操作，减少并发问题
 
--version-2- first-Django-app part 1-4
+-version-2- first-Django-app part 4-5
+
+1.class IndexView(generic.ListView):
+    template_name = "polls/index.html"
+    context_object_name = "latest_question_list"
+
+    def get_queryset(self):
+        """Return the last five published questions."""
+        return Question.objects.order_by("-pub_date")[:5]
+
+此段代码中定义context_object_name = "latest_question_list"是为了给Django提供上下文变量名
+
+2.Question.objects.filter(pub_date__lte=timezone.now()).order_by("-pub_date")[:5]
+此代码中的pub_date__lte为ORM中内置的查询条件，可作为判断语句使用
+
+-version-finall- first-Django-app part 4-8
+
